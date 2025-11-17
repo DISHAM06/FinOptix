@@ -1,0 +1,64 @@
+# -------------------------
+# Python
+# -------------------------
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.pkl
+*.pickle
+*.h5
+*.hdf5
+*.db
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+*.ipynb
+
+# -------------------------
+# Operating System files
+# -------------------------
+.DS_Store
+Thumbs.db
+
+# -------------------------
+# VS Code & IDE files
+# -------------------------
+.vscode/
+*.code-workspace
+
+# -------------------------
+# Logs & cache
+# -------------------------
+*.log
+.cache/
+*.tmp
+
+# -------------------------
+# Data files (you don't want to upload large datasets)
+# -------------------------
+*.csv
+*.json
+*.xlsx
+*.zip
+*.tar
+*.gz
+*.rar
+
+# -------------------------
+# Environment variables
+# -------------------------
+.env
+*.env
+
+# -------------------------
+# Build/output folders
+# -------------------------
+dist/
+build/
+*.egg-info/
