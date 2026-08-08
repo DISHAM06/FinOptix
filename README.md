@@ -4,6 +4,8 @@ FinOptix is a Python-based **portfolio optimization and risk analysis system** p
 
 It automatically:
 
+
+
 - Fetches market data (yfinance)
 - Computes returns & covariance
 - Optimizes portfolio weights
@@ -53,6 +55,14 @@ It automatically:
 | Version Control | Git, GitHub |
 
 ---
+
+
+
+
+
+ //Added this comment for testing
+
+
 
 ## 📂 Project Structure
 
